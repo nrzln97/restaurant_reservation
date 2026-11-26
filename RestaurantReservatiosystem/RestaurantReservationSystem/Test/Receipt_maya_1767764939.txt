@@ -1,0 +1,6 @@
+CUSTOMER RECEIPT
+----------------
+Chocolate Lava Cake x2 = RM 30
+Chicken Chop x2 = RM 36
+----------------
+TOTAL: RM 59.4

@@ -1,0 +1,5 @@
+CUSTOMER RECEIPT
+----------------
+Cheesecake x5 = RM 70
+----------------
+TOTAL: RM 70

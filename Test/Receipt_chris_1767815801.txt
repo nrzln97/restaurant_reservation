@@ -1,0 +1,9 @@
+CUSTOMER RECEIPT
+----------------
+Chicken Chop x3 = RM 54
+Spaghetti Carbonara x2 = RM 50
+Fresh Orange Juice x2 = RM 16
+Iced Lemon Tea x2 = RM 10
+Chocolate Lava Cake x2 = RM 30
+----------------
+TOTAL: RM 160

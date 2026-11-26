@@ -1,0 +1,18 @@
+======================================
+          RASAYANG RESTAURANT         
+        Authentic Malay Cuisine       
+======================================
+ Customer: Nur Hani
+ Date:     Walk-in
+--------------------------------------
+Item                Qty       Price
+--------------------------------------
+Spaghetti Carbonara 1    RM   20.00
+Lamb Chop           1    RM   35.00
+Chocolate Brownie   1    RM   12.00
+Fresh Orange Juice  2    RM   18.00
+--------------------------------------
+======================================
+TOTAL PAID               RM   85.00
+======================================
+      Thank you for dining with us!   

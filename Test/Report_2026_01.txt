@@ -1,0 +1,32 @@
+==============================================================
+   RESTAURANT MANAGEMENT SYSTEM - MONTHLY OPERATIONS REPORT   
+==============================================================
+ REPORT PERIOD: 1/2026
+ GENERATED ON : 1768058993 (Unix Timestamp)
+--------------------------------------------------------------
+
+[1] RESERVATION & BOOKING HEALTH
+    Total Bookings Received : 43
+    Confirmed Visits        : 35
+    Total Cancellations     : 8
+    Unique Customers        : 19 (Active bookers)
+    Cancellation Rate       : 18.6%
+
+[2] FINANCIAL PERFORMANCE
+    Total Revenue           : RM 5865.00
+    Total Transactions      : 65
+    Average Order Value     : RM 90.23
+    Gross Profit (Est 60%)  : RM 3519.00
+
+[3] SERVICE CHANNELS (Dine-in vs Takeaway)
+    Dine-In (Staff POS)     : 24 (36.9%)
+    Takeaway/App            : 41 (63.1%)
+    Peak Business Shift     : Afternoon Lunch
+
+[4] MENU INTELLIGENCE
+    Star Item (This Month)  : BBQ Chicken Pizza
+    Trending (Last 7 Days)  : BBQ Chicken Pizza
+
+==============================================================
+ END OF REPORT
+==============================================================

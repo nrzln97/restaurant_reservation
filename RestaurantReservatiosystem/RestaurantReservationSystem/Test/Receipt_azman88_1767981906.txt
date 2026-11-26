@@ -1,0 +1,5 @@
+CUSTOMER RECEIPT
+----------------
+Chicken Chop x2 = RM 44
+----------------
+TOTAL: RM 44

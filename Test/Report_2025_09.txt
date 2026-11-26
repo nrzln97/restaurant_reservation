@@ -1,0 +1,32 @@
+==============================================================
+     RASAYANG RESTAURANT - MONTHLY OPERATIONS REPORT          
+==============================================================
+ REPORT PERIOD: 9/2025
+ GENERATED ON : 1768084570 (Unix Timestamp)
+--------------------------------------------------------------
+
+[1] RESERVATION & BOOKING HEALTH
+    Total Bookings Received : 9
+    Confirmed Visits        : 7
+    Total Cancellations     : 2
+    Unique Customers        : 9 (Active bookers)
+    Cancellation Rate       : 22.2%
+
+[2] FINANCIAL PERFORMANCE
+    Total Revenue           : RM 395.00
+    Total Transactions      : 12
+    Average Order Value     : RM 32.92
+    Gross Profit (Est 60%)  : RM 237.00
+
+[3] SERVICE CHANNELS
+    Dine-In (Staff POS)     : 4 (33.3%)
+    Takeaway/App            : 8 (66.7%)
+    Peak Business Shift     : Balanced
+
+[4] MENU INTELLIGENCE
+    Star Item (This Month)  : Teh Tarik
+    Trending (Last 7 Days)  : Spaghetti Bolognese
+
+==============================================================
+ END OF REPORT
+==============================================================

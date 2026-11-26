@@ -1,0 +1,7 @@
+CUSTOMER RECEIPT
+----------------
+Hainanese Chicken Rice x2 = RM 26
+Lamb Chop x1 = RM 35
+Ice Lemon Tea x2 = RM 12
+----------------
+TOTAL: RM 73

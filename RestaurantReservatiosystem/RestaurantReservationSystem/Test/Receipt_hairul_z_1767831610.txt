@@ -1,0 +1,7 @@
+CUSTOMER RECEIPT
+----------------
+Curry Laksa x4 = RM 56
+Watermelon Juice x2 = RM 18
+Ice Kacang x1 = RM 8
+----------------
+TOTAL: RM 82

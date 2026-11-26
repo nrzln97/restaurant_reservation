@@ -1,0 +1,8 @@
+CUSTOMER RECEIPT
+----------------
+Nachos Cheese x10 = RM 160
+Nasi Lemak Special x20 = RM 300
+Hot Latte x5 = RM 55
+Iced Americano x6 = RM 54
+----------------
+TOTAL: RM 569

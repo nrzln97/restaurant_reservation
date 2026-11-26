@@ -1,0 +1,8 @@
+CUSTOMER RECEIPT
+----------------
+Caesar Salad x1 = RM 15
+Watermelon Juice x2 = RM 18
+Spaghetti Carbonara x2 = RM 40
+----------------
+DISCOUNT: -RM 7.3
+TOTAL: RM 65.7

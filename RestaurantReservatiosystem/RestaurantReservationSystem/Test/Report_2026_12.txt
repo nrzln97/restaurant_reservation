@@ -1,0 +1,32 @@
+==============================================================
+   RESTAURANT MANAGEMENT SYSTEM - MONTHLY OPERATIONS REPORT   
+==============================================================
+ REPORT PERIOD: 12/2026
+ GENERATED ON : 1767963161 (Unix Timestamp)
+--------------------------------------------------------------
+
+[1] RESERVATION & BOOKING HEALTH
+    Total Bookings Received : 0
+    Confirmed Visits        : 0
+    Total Cancellations     : 0
+    Unique Customers        : 0 (Active bookers)
+    Cancellation Rate       : 0.0%
+
+[2] FINANCIAL PERFORMANCE
+    Total Revenue           : RM 0.00
+    Total Transactions      : 0
+    Average Order Value     : RM 0.00
+    Gross Profit (Est 60%)  : RM 0.00
+
+[3] SERVICE CHANNELS (Staff vs Self-Service)
+    Dine-In (Staff POS)     : 0 (0.0%)
+    Takeaway/App            : 0 (0.0%)
+    Peak Business Shift     : Balanced
+
+[4] MENU INTELLIGENCE
+    Star Item (This Month)  : None
+    Trending (Last 7 Days)  : BBQ Chicken Pizza
+
+==============================================================
+ END OF REPORT
+==============================================================

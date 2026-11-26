@@ -1,0 +1,8 @@
+CUSTOMER RECEIPT
+----------------
+Nachos Cheese x1 = RM 16
+Spaghetti Carbonara x1 = RM 20
+Satay Chicken x1 = RM 18
+----------------
+DISCOUNT: -RM 5.4
+TOTAL: RM 48.6

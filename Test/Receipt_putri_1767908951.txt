@@ -1,0 +1,11 @@
+CUSTOMER RECEIPT
+----------------
+BBQ Chicken Pizza x5 = RM 140
+Curry Laksa x5 = RM 70
+Chocolate Milkshake x3 = RM 39
+Hot Latte x3 = RM 33
+Fruit Platter x3 = RM 30
+Nachos Cheese x5 = RM 80
+----------------
+DISCOUNT: -RM 39.2
+TOTAL: RM 352.8

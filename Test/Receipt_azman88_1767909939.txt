@@ -1,0 +1,7 @@
+CUSTOMER RECEIPT
+----------------
+BBQ Chicken Pizza x20 = RM 560
+BBQ Chicken Pizza x20 = RM 560
+Hot Latte x10 = RM 110
+----------------
+TOTAL: RM 1230

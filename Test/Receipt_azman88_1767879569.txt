@@ -1,0 +1,6 @@
+CUSTOMER RECEIPT
+----------------
+Nasi Lemak Special x3 = RM 45
+Satay Chicken x1 = RM 18
+----------------
+TOTAL: RM 63

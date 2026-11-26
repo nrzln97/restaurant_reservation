@@ -1,0 +1,32 @@
+==============================================================
+   RESTAURANT MANAGEMENT SYSTEM - MONTHLY OPERATIONS REPORT   
+==============================================================
+ REPORT PERIOD: 8/2025
+ GENERATED ON : 1767976669 (Unix Timestamp)
+--------------------------------------------------------------
+
+[1] RESERVATION & BOOKING HEALTH
+    Total Bookings Received : 8
+    Confirmed Visits        : 8
+    Total Cancellations     : 0
+    Unique Customers        : 8 (Active bookers)
+    Cancellation Rate       : 0.0%
+
+[2] FINANCIAL PERFORMANCE
+    Total Revenue           : RM 513.00
+    Total Transactions      : 8
+    Average Order Value     : RM 64.12
+    Gross Profit (Est 60%)  : RM 307.80
+
+[3] SERVICE CHANNELS (Staff vs Self-Service)
+    Dine-In (Staff POS)     : 0 (0.0%)
+    Takeaway/App            : 8 (100.0%)
+    Peak Business Shift     : Dinner Service
+
+[4] MENU INTELLIGENCE
+    Star Item (This Month)  : Ice Lemon Tea
+    Trending (Last 7 Days)  : BBQ Chicken Pizza
+
+==============================================================
+ END OF REPORT
+==============================================================

@@ -1,0 +1,7 @@
+CUSTOMER RECEIPT
+----------------
+Spaghetti Bolognese x18 = RM 324
+Spaghetti Bolognese x27 = RM 486
+Spaghetti Bolognese x2 = RM 36
+----------------
+TOTAL: RM 846

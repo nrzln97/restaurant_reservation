@@ -1,0 +1,5 @@
+CUSTOMER RECEIPT
+----------------
+Chocolate Brownie x10 = RM 120
+----------------
+TOTAL: RM 120

@@ -1,0 +1,8 @@
+CUSTOMER RECEIPT
+----------------
+Nasi Lemak Special x4 = RM 60
+Teh Tarik x4 = RM 16
+Mushroom Soup x2 = RM 24
+----------------
+DISCOUNT: -RM 10
+TOTAL: RM 90

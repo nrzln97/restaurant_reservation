@@ -1,0 +1,7 @@
+CUSTOMER RECEIPT
+----------------
+Fish and Chips x4 = RM 80
+Teh Tarik x4 = RM 16
+Fruit Platter x2 = RM 20
+----------------
+TOTAL: RM 116

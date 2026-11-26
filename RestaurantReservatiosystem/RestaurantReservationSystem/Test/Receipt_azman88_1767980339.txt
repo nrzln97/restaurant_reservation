@@ -1,0 +1,9 @@
+CUSTOMER RECEIPT
+----------------
+Chocolate Brownie x20 = RM 240
+Garlic Bread x10 = RM 80
+Mushroom Soup x10 = RM 120
+Spaghetti Carbonara x10 = RM 200
+Fruit Platter x5 = RM 50
+----------------
+TOTAL: RM 690

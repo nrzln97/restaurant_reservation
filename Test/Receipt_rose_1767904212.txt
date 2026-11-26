@@ -1,0 +1,11 @@
+CUSTOMER RECEIPT
+----------------
+French Fries x2 = RM 18
+Chocolate Milkshake x1 = RM 13
+Fresh Orange Juice x2 = RM 18
+Watermelon Juice x1 = RM 9
+Chicken Chop x2 = RM 44
+Lamb Chop x2 = RM 70
+----------------
+DISCOUNT: -RM 17.2
+TOTAL: RM 154.8

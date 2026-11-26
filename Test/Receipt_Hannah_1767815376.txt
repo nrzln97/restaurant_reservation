@@ -1,0 +1,10 @@
+CUSTOMER RECEIPT
+----------------
+Chocolate Lava Cake x1 = RM 15
+Fresh Orange Juice x1 = RM 8
+Iced Lemon Tea x1 = RM 5
+Spaghetti Carbonara x2 = RM 50
+Wagyu Steak x1 = RM 120
+----------------
+DISCOUNT: -RM 19.8
+TOTAL: RM 178.2

@@ -1,0 +1,32 @@
+==============================================================
+     RASAYANG RESTAURANT - MONTHLY OPERATIONS REPORT          
+==============================================================
+ REPORT PERIOD: 12/2025
+ GENERATED ON : 1768090849 (Unix Timestamp)
+--------------------------------------------------------------
+
+[1] RESERVATION & BOOKING HEALTH
+    Total Bookings Received : 10
+    Confirmed Visits        : 10
+    Total Cancellations     : 0
+    Unique Customers        : 10 (Active bookers)
+    Cancellation Rate       : 0.0%
+
+[2] FINANCIAL PERFORMANCE
+    Total Revenue           : RM 1247.00
+    Total Transactions      : 12
+    Average Order Value     : RM 103.92
+    Gross Profit (Est 60%)  : RM 748.20
+
+[3] SERVICE CHANNELS
+    Dine-In (Staff POS)     : 3 (25.0%)
+    Takeaway/App            : 9 (75.0%)
+    Peak Business Shift     : Dinner Service
+
+[4] MENU INTELLIGENCE
+    Star Item (This Month)  : Ribeye Steak
+    Trending (Last 7 Days)  : BBQ Chicken Pizza
+
+==============================================================
+ END OF REPORT
+==============================================================

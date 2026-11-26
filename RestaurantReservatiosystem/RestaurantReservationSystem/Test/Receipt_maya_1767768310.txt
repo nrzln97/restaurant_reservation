@@ -1,0 +1,5 @@
+CUSTOMER RECEIPT
+----------------
+Mushroom Soup x2 = RM 24
+----------------
+TOTAL: RM 24

@@ -1,0 +1,8 @@
+CUSTOMER RECEIPT
+----------------
+Mushroom Soup x3 = RM 36
+Chocolate Lava Cake x2 = RM 30
+Spaghetti Carbonara x3 = RM 75
+----------------
+DISCOUNT: -RM 14.1
+TOTAL: RM 126.9

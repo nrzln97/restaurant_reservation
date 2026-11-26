@@ -1,0 +1,7 @@
+CUSTOMER RECEIPT
+----------------
+Hot Latte x2 = RM 22
+Ribeye Steak x2 = RM 110
+----------------
+DISCOUNT: -RM 13.2
+TOTAL: RM 118.8

@@ -1,0 +1,12 @@
+CUSTOMER RECEIPT
+----------------
+Hainanese Chicken Rice x10 = RM 130
+Beef Burger x5 = RM 125
+Ribeye Steak x5 = RM 275
+Cheesecake x2 = RM 28
+Chocolate Milkshake x5 = RM 65
+Fresh Orange Juice x5 = RM 45
+Caesar Salad x4 = RM 60
+----------------
+DISCOUNT: -RM 72.8
+TOTAL: RM 655.2

@@ -1,0 +1,15 @@
+========================================
+      ENTERPRISE RESTAURANT SYSTEM      
+========================================
+Customer: Daniel Lee
+Date: 2026-01-09
+----------------------------------------
+Item                Qty  Price
+----------------------------------------
+Chicken Chop         x3     RM 54.00
+Chocolate Lava Cake  x1     RM 15.00
+Fresh Orange Juice   x2     RM 16.00
+Iced Lemon Tea       x1     RM 5.00
+----------------------------------------
+GRAND TOTAL: RM 90.00
+========================================
